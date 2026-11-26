@@ -4,7 +4,7 @@ Lettore EPUB per Android con lettura ad alta voce **offline**: voci neurali (Kok
 
 ## Installazione
 
-1. Apri la pagina [Releases](../../releases/latest) dal telefono e scarica `narra-1.0.0.apk`.
+1. Apri la pagina [Releases](../../releases/latest) dal telefono e scarica il file `narra-….apk` dell'ultima versione.
 2. Aprilo: Android chiederà di consentire l'installazione da questa fonte (browser o file manager).
 3. Al primo ascolto Narra ti propone di scaricare le voci dalle **Impostazioni** (Kokoro ~350 MB, Piper ~67 MB): meglio in Wi-Fi.
 
