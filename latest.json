@@ -1,0 +1,6 @@
+{
+  "version": "1.1.0",
+  "notes": "Novità di Narra 1.1.0\n• Cambio pagina animato anche con un tocco sul bordo.\n• Note: toccando il numero di una nota la spiegazione compare in un riquadro, senza andare in fondo al libro. Se salti a una nota o a un altro punto compare \"Torna al testo\" e la posizione salvata non cambia.\n• Dizionario offline: selezionando una parola, sotto la traduzione trovi forma base, significati, esempi e pronuncia (italiano e inglese, da scaricare una volta).\n• Aggiornamenti automatici: da ora Narra ti avvisa quando esce una versione nuova.",
+  "apk": "https://raw.githubusercontent.com/yctq/narra-releases/main/apk/Narra-1.1.0.apk",
+  "size": 58026775
+}
