@@ -28,3 +28,9 @@ La cartella `dizionari/` contiene i dizionari offline che Narra scarica da sola 
 
 - `narra-dict-it`: Wikizionario (CC BY-SA), estratto da [snizio/italian-wiktionary-parser](https://github.com/snizio/italian-wiktionary-parser) (aprile 2024);
 - `narra-dict-en`: WordNet 3.1 (Princeton University, licenza WordNet) e CMU Pronouncing Dictionary.
+
+## Voci
+
+La cartella `voci/` contiene le voci che Narra scarica da sola:
+
+- `phonon-40m-it`: [Phonon 40M italiano](https://huggingface.co/gradium/phonon-40m-it) di Gradium, licenza [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.it) (solo uso non commerciale). File originali non modificati, raccolti in un archivio. Phonon si basa su Pocket TTS e sul codec Mimi di Kyutai.
